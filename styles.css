@@ -1,0 +1,65 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+}
+
+#container{
+    background-color:#F9F8F6;
+    max-width: 700px;
+    margin: 0 auto; /* top-bottom: 0, left-right: auto */
+    padding: 10px;
+    text-align: center; /* centers contents of the div horizontally */
+    border-radius: 5px;
+    box-shadow: 0 0 8px rgba(0, 0, 0,0.2);
+   /* horizontal offset (0) → horizontal side of the shadow */
+   /* vertical offset (0) → vertical side of the shadow */
+   /* blur(8) → how spread out the shadow is */
+   /* color → specify the color of your shadow */
+}
+
+input[type="text"]{
+  width: 50%;
+  padding: 7px;
+  font-size: 17px;
+  color: blue;
+  margin-right: 10px;
+}
+button{
+    background-color: #555;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 8px 16px;   /* padding: top right bottom left; */
+    font-size: 17px;
+    border-radius: 3px;
+}
+button:hover{
+    background-color: #858585;
+}
+/* we will style the ul and list items after javacript*/ 
+ul{
+    list-style: none;
+    padding: 0;
+    margin-top: 25px;
+}
+li{
+    background-color: #eee;
+    padding: 5px;
+    margin-bottom: 5px;
+    display: flex;
+    justify-content: space-between;  /* aligns items horizontally */
+    align-items: center; /* aligns items vertically */
+
+}
+.deletebutton{
+    background-color: rgb(255, 0, 0);
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 8px 16px;   /* padding: top right bottom left; */
+    font-size: 15px;
+    border-radius: 3px; 
+}
+.deletebutton:hover{
+    background-color: rgb(238, 92, 92); 
+}
